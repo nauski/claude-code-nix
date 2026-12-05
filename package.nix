@@ -24,24 +24,24 @@
 }:
 
 let
-  version = "2.1.336";
+  version = "2.1.337";
 
   platformMap = {
     "x86_64-linux" = {
       platform = "linux-x64";
-      sha256 = "0q12shbqwbbai5vpri8r08swrs6yiqw819c293f7zi0vab682ifk";
+      sha256 = "1sa0cy0f1cz0z8qzqsqh5d07b6zap38g4vmwp1mx0wd8c7hdfykh";
     };
     "aarch64-linux" = {
       platform = "linux-arm64";
-      sha256 = "1p19w8a9pls4gs6gpn6ha39h0msqzlkvjx4dmq15h1mkr5380z3h";
+      sha256 = "036jzkm87snsjiy7vpgryklq4znihic715xa1kj7xynmviy3h48r";
     };
     "x86_64-darwin" = {
       platform = "darwin-x64";
-      sha256 = "028isz0ld7fgw73qkfwqirk7gbfp6717glvxs6qsd0l3jmwm1ia1";
+      sha256 = "0mjda0cyv58i2an086zs45qxp9k1blrchwfgw3yj85awa93mxwlx";
     };
     "aarch64-darwin" = {
       platform = "darwin-arm64";
-      sha256 = "1qn6xvvs21f85x92bkmk10qd6ag9fm23rn5crg07jczk33crx0xa";
+      sha256 = "123kq6v0rznqyxfbwf46m4qj1myddlxk3yj4dwdnkmbcywqvvf6m";
     };
   };
 
